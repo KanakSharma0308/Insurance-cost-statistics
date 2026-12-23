@@ -5,7 +5,7 @@ Question
 Which factors are associated with higher insurance charges, and are the differences statistically significant?
 
 Data
-
+https://github.com/KanakSharma0308/Insurance-cost-statistics/blob/main/insurance.csv
 data/insurance.csv: 1,338 records (1,337 after removing 1 duplicate) with age, sex, BMI, children, smoker, region and charges. Source: Machine-Learning-with-R-datasets, from Brett Lantz's Machine Learning with R. It is a simulated teaching dataset, so the findings do not describe a real insurer.
 
 Methods
